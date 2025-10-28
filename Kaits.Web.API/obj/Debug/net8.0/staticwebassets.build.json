@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "D1h+SLMY6ZWxoxX3DJ8tBJ4OD3DObu0OQKVBfVumStQ=",
+  "Source": "Kaits.Web.API",
+  "BasePath": "_content/Kaits.Web.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

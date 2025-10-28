@@ -1,0 +1,11 @@
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\bin\Debug\net8.0\Kaits.Domain.deps.json
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\bin\Debug\net8.0\Kaits.Domain.dll
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\bin\Debug\net8.0\Kaits.Domain.pdb
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\Kaits.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\Kaits.Domain.AssemblyInfoInputs.cache
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\Kaits.Domain.AssemblyInfo.cs
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\Kaits.Domain.csproj.CoreCompileInputs.cache
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\Kaits.Domain.dll
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\refint\Kaits.Domain.dll
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\Kaits.Domain.pdb
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Domain\obj\Debug\net8.0\ref\Kaits.Domain.dll

@@ -1,0 +1,6 @@
+@Kaits.Web.API_HostAddress = http://localhost:5188
+
+GET {{Kaits.Web.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

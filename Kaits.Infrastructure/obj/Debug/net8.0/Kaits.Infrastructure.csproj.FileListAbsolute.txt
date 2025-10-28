@@ -1,0 +1,15 @@
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\bin\Debug\net8.0\Kaits.Infrastructure.deps.json
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\bin\Debug\net8.0\Kaits.Infrastructure.dll
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\bin\Debug\net8.0\Kaits.Infrastructure.pdb
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\bin\Debug\net8.0\Kaits.Domain.dll
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\bin\Debug\net8.0\Kaits.Domain.pdb
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.Infrastructure.AssemblyInfo.cs
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.In.5C2E0799.Up2Date
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.Infrastructure.dll
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\refint\Kaits.Infrastructure.dll
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\Kaits.Infrastructure.pdb
+C:\Users\GRLL\source\repos\Kaits.Web.API\Kaits.Infrastructure\obj\Debug\net8.0\ref\Kaits.Infrastructure.dll
